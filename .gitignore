@@ -1,0 +1,16 @@
+# Large raw dataset archive (exceeds GitHub 100 MB limit)
+archive (3).zip
+
+# Unused single-record Excel file and Anaconda copy
+ECG_Record_100 (1).xlsx
+anaconda_projects/7ccca676-db35-4299-beb5-ff2482bd3fd3/
+
+# Local Jupyter / Anaconda state and scratch notebooks
+.ipynb_checkpoints/
+anaconda_projects/.ipynb_checkpoints/
+anaconda_projects/db/
+Untitled.ipynb
+
+# Python cache
+__pycache__/
+*.py[cod]
